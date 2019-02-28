@@ -3,6 +3,6 @@
 
 ## Composition de groupe
 * Viroux Nicolas vps651918.ovh.net --> IP : 51.77.203.86 
-* Conde Ibrahima vps651916.ovh.net --> IP : 51.77.203.
-* Liber Maxime vps651917.ovh.net --> IP : 51.77.203.86 
+* Conde Ibrahima vps651916.ovh.net --> IP : 51.77.203.63
+* Liber Maxime vps651917.ovh.net --> IP : 51.77.203.64
 
