@@ -1,5 +1,6 @@
 # Projet d'Administration Système - WoodyToys
 ## Description
+L’entreprise qui nous contacte est l’entreprise WoodyToys (WT), qui fabrique de manière artisanale des jouets en bois .L’entreprise souhaite remplacer ses serveurs vieillissants, et fait appel à nous pour la phase de conception et de validation d’une nouvelle infrastructure d’hébergement des services informatiques.
 
 ## Composition de groupe
 * Viroux Nicolas vps651918.ovh.net --> IP : 51.77.203.86 
