@@ -2,7 +2,7 @@
 
 DNS (Domain Name system) permet d'établir la correspondance entre le nom de domaine et son adresse IP.
 Pour accéder à nos sites, il faut tout simplement écrire "www.wt14.ephec-ti.be" et non les adresses IP.
-
+<hr>
 ### installation
 
 Nous avons décidés de prendre une image docker du dockerHub déjà existentielle et travailler avec BIND9.
