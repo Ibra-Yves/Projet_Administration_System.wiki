@@ -10,7 +10,7 @@
 
 ## WEB
 ### Fichiers de configuration et d"installation 
-*[Configuration Web]()
-*[Installation](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/CONFIGURATION)
+* [Configuration Web]()
+* [Installation](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/CONFIGURATION)
 
 ### Difficultés rencontrées:
