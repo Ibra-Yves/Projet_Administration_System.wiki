@@ -1,7 +1,7 @@
 ## DNS
 ### Fichiers de configuration et d'installation
 * [Configuration DNS](https://github.com/Ibra-Yves/Projet_Administration_System)
-* [Installation container]()
+* [Installation container](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/CONFIGURATION)
 
 ### Difficultés rencontrées: 
 * Nous avons du mal concernant le fichier de zone.
