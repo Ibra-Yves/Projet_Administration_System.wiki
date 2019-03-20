@@ -4,7 +4,7 @@ DNS (Domain Name system) permet d'établir la correspondance entre le nom de dom
 Pour accéder à nos sites, il faut tout simplement écrire "www.wt14.ephec-ti.be" et non les adresses IP.
 <hr>
 
-### installation
+### installation 
 
 Nous avons décidés de prendre une image docker du dockerHub déjà existentielle et travailler avec BIND9.
 
@@ -33,7 +33,7 @@ Après avoir hésité entre Apache et Nginx, nous avons fini par choisir Nginx c
 * www
 * intranet
 
-### installation
+### installation du server Web
 
 commande pour lancer l'image docker:
 
