@@ -33,7 +33,7 @@ Après avoir hésité entre Apache et Nginx, nous avons fini par choisir Nginx c
 * www
 * intranet
 
-### installation du server Web
+### Installation du server Web
 
 commande pour lancer l'image docker:
 
