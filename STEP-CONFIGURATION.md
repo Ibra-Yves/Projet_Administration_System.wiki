@@ -50,17 +50,32 @@ Et pour terminer, remplacer l'ancienne config par celle ci dessous
 
 <pre>
 <code>
-
- server {
-        listen 80;
-
+server {
+        listen [::]:80 default_server;
+        listen 80 default_server;
+        root /usr/share/nginx/html/www;
+        index index.html index.htm;
+        server_name www.wt14.ephec-ti.be;
         location / {
-                root /usr/share/nginx/html/;
-                index index.html index.htm;
+                try_files $uri $uri/ =404;
         }
-
-        server_name intranet.wt14.ephec-ti.be;
 }
+
+server {
+         listen 80;
+
+         root /usr/share/nginx/html/intranet;
+         index index.html index.htm;
+
+         server_name intranet.wt14.ephec-ti.be;
+
+         location / {
+                allow 51.77.203.64;
+                deny all;
+
+         }
+
+ }
 
 server {
         listen 80;
@@ -71,14 +86,6 @@ server {
         server_name b2b.wt14.ephec-ti.be;
 }
 
-server {
-        listen 80;
-
-        root /usr/share/nginx/html/www;
-        index index.php index.html index.htm;
-
-        server_name www.wt14.ephec-ti.be;
-}
 
 </code>
 </pre>
