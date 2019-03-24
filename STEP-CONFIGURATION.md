@@ -31,7 +31,7 @@ Après avoir hésité entre Apache et Nginx, nous avons fini par choisir Nginx c
 
 * b2b
 * www
-* intranet
+* intranet 
 
 ### Installation du server Web
 
