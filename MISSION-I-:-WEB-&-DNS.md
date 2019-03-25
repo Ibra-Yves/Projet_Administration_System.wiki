@@ -14,3 +14,4 @@
 * [Installation](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/STEP-CONFIGURATION)
 
 ### Difficultés rencontrées:
+* Grosse difficulté à configuré certificats SSL 
