@@ -1,6 +1,6 @@
 ## DNS
 ### Fichiers de configuration et d'installation
-* [Configuration DNS](https://github.com/Ibra-Yves/Projet_Administration_System)
+* [Configuration DNS](https://github.com/Ibra-Yves/Projet_Administration_System/tree/master/DNS)
 * [Installation container](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/STEP-CONFIGURATION)
 
 ### Difficultés rencontrées: 
