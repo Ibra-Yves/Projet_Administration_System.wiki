@@ -11,7 +11,7 @@
 
 ## WEB
 ### Fichiers de configuration et d"installation 
-* [Configuration Web](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/STEP-CONFIGURATION)
+* [Configuration Web](https://github.com/Ibra-Yves/Projet_Administration_System/tree/master/Website)
 * [Installation](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/STEP-CONFIGURATION)
 
 ### Difficultés rencontrées:
