@@ -12,3 +12,6 @@ L’entreprise qui nous contacte est l’entreprise WoodyToys (WT), qui fabrique
 * [Mission II : Mail](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/MISSION-II-:-Mail)
 * [Mission III : voIP](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/MISSION-III-:-voIP)
 
+## Schéma WoodyToys
+file:///C:/Users/Liber%20Maxime/Desktop/Woodytoys.PNG
+
