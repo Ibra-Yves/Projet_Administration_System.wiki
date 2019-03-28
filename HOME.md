@@ -15,3 +15,6 @@ L’entreprise qui nous contacte est l’entreprise WoodyToys (WT), qui fabrique
 ## Schéma WoodyToys
 ![image2](https://github.com/Ibra-Yves/Projet_Administration_System/blob/master/Sch%C3%A9mas/Woodytoys.PNG)
 
+## Schéma Prototype
+![image2](https://github.com/Ibra-Yves/Projet_Administration_System/blob/master/Sch%C3%A9mas/Prototype.PNG)
+
