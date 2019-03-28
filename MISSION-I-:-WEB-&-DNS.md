@@ -8,10 +8,11 @@
 
 
 
+
 ## WEB
 ### Fichiers de configuration et d"installation 
 * [Configuration Web](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/STEP-CONFIGURATION)
 * [Installation](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/STEP-CONFIGURATION)
 
 ### Difficultés rencontrées:
-* Grosse difficulté à configuré certificats SSL 
+* Grosse difficulté à configurer certificats SSL 
