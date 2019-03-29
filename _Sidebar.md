@@ -12,7 +12,7 @@
 * [Installation Web](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Installation-Web)
 * [Rapports](https://github.com/Ibra-Yves/Projet_Administration_System/tree/master/Rapports/Mission%201)
 * [Maintenance DNS]()
-* [Maintenace Web]()
+* [Maintenance Web]()
 
 # **MISSION II : Mail**
 
