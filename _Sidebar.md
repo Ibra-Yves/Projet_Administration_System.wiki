@@ -7,7 +7,7 @@
 # **MISSION I : DNS & Web**
 
 * [Configuration DNS](https://github.com/Ibra-Yves/Projet_Administration_System/tree/master/DNS)
-* [Installation DNS]()
+* [Installation DNS](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Installation-DNS)
 * [Configuration Web]()
 * [Installation Web]()
 
