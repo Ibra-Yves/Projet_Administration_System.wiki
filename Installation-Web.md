@@ -1,6 +1,4 @@
 
-
-
 ## Web
 
 Après avoir hésité entre Apache et Nginx, nous avons fini par choisir Nginx comme server web pour gérer nos trois sites
