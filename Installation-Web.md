@@ -3,9 +3,9 @@
 
 Après avoir hésité entre Apache et Nginx, nous avons fini par choisir Nginx comme server web pour gérer nos trois sites
 
-* b2b
-* www
-* intranet 
+* b2b => Site qui permet de commander
+* www => Site qui présente l'entreprise
+* intranet => Site qui est uniquement accessible aux employés
 
 ### Installation du server Web
 
@@ -18,9 +18,9 @@ Pour configurer, il faut d'abord se rendre dans le docker à l'aide de la comman
 
 > sudo docker exec -ti ngnix bash
 
-puis ouvrir la config avec nano  > sudo nano /etc/nginx/conf.d/default/conf
+puis ouvrir la config avec nano ou n'importe quel éditeur de texte  > sudo nano /etc/nginx/conf.d/default/conf
 
-Et pour terminer, remplacer l'ancienne config par celle ci dessous
+Et pour terminer, remplacer l'ancienne config par celle-ci dessous
 
 <pre>
 <code>
