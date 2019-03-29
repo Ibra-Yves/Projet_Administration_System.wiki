@@ -20,7 +20,7 @@ Pour configurer, il faut d'abord se rendre dans le docker à l'aide de la comman
 
 puis ouvrir la config avec nano ou n'importe quel éditeur de texte  > sudo nano /etc/nginx/conf.d/default/conf
 
-Et pour terminer, remplacer l'ancienne config par celle-ci dessous
+Et pour terminer, remplacer l'ancienne config par celle-ci dessous :
 
 <pre>
 <code>
