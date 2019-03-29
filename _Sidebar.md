@@ -8,7 +8,7 @@
 
 * [Configuration DNS](https://github.com/Ibra-Yves/Projet_Administration_System/tree/master/DNS)
 * [Installation DNS](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Installation-DNS)
-* [Configuration Web]()
+* [Configuration Web](https://github.com/Ibra-Yves/Projet_Administration_System/tree/master/Website)
 * [Installation Web]()
 
 # **MISSION II : Mail**
