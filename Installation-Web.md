@@ -3,7 +3,7 @@
 
 Après avoir hésité entre Apache et Nginx, nous avons fini par choisir Nginx comme server web pour gérer nos trois sites
 
-* b2b => Site qui permet de commander
+* b2b => Site vente de produit
 * www => Site qui présente l'entreprise
 * intranet => Site qui est uniquement accessible aux employés
 
