@@ -11,14 +11,14 @@ Après avoir hésité entre Apache et Nginx, nous avons fini par choisir Nginx c
 
 commande pour lancer l'image docker:
 
-> docker run --name nginx -p 80:80 -p 443:443 -v /home/maxime/siteWeb:/usr/share/nginx/html:rw -d nginx
+> `docker run --name nginx -p 80:80 -p 443:443 -v /home/maxime/siteWeb:/usr/share/nginx/html:rw -d nginx`
 
 les pages html on été créé dans les sous dossier /www /b2b et /intranet.
 Pour configurer, il faut d'abord se rendre dans le docker à l'aide de la commande:
 
-> sudo docker exec -ti ngnix bash
+> `sudo docker exec -ti ngnix bash`
 
-puis ouvrir la config avec nano ou n'importe quel éditeur de texte  > sudo nano /etc/nginx/conf.d/default/conf
+puis ouvrir la config avec nano ou n'importe quel éditeur de texte  > `sudo nano /etc/nginx/conf.d/default/conf`
 
 Et pour terminer, remplacer l'ancienne config par celle-ci dessous :
 
