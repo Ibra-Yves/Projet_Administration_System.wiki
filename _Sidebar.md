@@ -16,6 +16,7 @@
 
 # **MISSION II : Mail**
 
+* [Configuration Mail](https://github.com/Ibra-Yves/Projet_Administration_System/tree/master/Mail)
 * [Installation Mail]()
 * [Installation Postfix]()
 * [Rapports](https://github.com/Ibra-Yves/Projet_Administration_System/tree/master/Rapports/Mission%202)
