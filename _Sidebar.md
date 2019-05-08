@@ -11,8 +11,8 @@
 * [Configuration Web](https://github.com/Ibra-Yves/Projet_Administration_System/tree/master/Website)
 * [Installation Web](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Installation-Web)
 * [Rapports](https://github.com/Ibra-Yves/Projet_Administration_System/tree/master/Rapports/Mission%201)
-* [Maintenance DNS](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Maintenance-DNS)
-* [Maintenance Web](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Maintenance-Web)
+* [Troubleshooting DNS](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Maintenance-DNS)
+* [Troubleshooting Web](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Maintenance-Web)
 
 # **MISSION II : Mail**
 
