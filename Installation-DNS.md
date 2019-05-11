@@ -31,13 +31,13 @@ Le serveur BIND a été configurée en ligne de commande et nous avons modifié 
 
 * [Fichiers BIND](https://github.com/Ibra-Yves/Projet_Administration_System/tree/master/DNS)
 
-I. Dans le fichier named.conf.local [click here](https://github.com/Ibra-Yves/Projet_Administration_System/blob/master/DNS/named.conf.local) 
+I. Dans le fichier [named.conf.local](https://github.com/Ibra-Yves/Projet_Administration_System/blob/master/DNS/named.conf.local) 
 nous avons ajouté une zone de type master.
 
-II. Dans le fichier named.conf.options [click here](https://github.com/Ibra-Yves/Projet_Administration_System/blob/master/DNS/named.conf.options)
+II. Dans le fichier [named.conf.options](https://github.com/Ibra-Yves/Projet_Administration_System/blob/master/DNS/named.conf.options)
 nous avons ajouté l'option listen-on
 
-III. Dans le fichier db.wt14.ephec-ti.be [click here](https://github.com/Ibra-Yves/Projet_Administration_System/blob/master/DNS/zones/db.wt14.ephec-ti.be)
+III. Dans le fichier [db.wt14.ephec-ti.be](https://github.com/Ibra-Yves/Projet_Administration_System/blob/master/DNS/zones/db.wt14.ephec-ti.be)
 Il s'agit du fichier db du groupe 14
 
 ### RELOAD
