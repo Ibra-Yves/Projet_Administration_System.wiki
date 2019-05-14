@@ -8,4 +8,7 @@ Pour lancer l'image il faut taper cette commande:
 
 Voici les 4 fichiers que nous avons modifié dans le container:
 
-1. * [users.conf](https://github.com/Ibra-Yves/Projet_Administration_System/blob/master/VoIP/config/users.conf) 
+1. [users.conf](https://github.com/Ibra-Yves/Projet_Administration_System/blob/master/VoIP/config/users.conf) 
+2. [extensions.conf](https://github.com/Ibra-Yves/Projet_Administration_System/blob/master/VoIP/config/extensions.conf)
+3. [sip.conf](https://github.com/Ibra-Yves/Projet_Administration_System/blob/master/VoIP/config/sip.conf)
+4. [voicemail.conf]()
