@@ -5,3 +5,7 @@ L'image que nous avons utilisé pour l'installation de VoIP est:
 Pour lancer l'image il faut taper cette commande:
 
 > `docker run -dti --name=voip -p 5060:5060/udp matiuso/debisterisk`
+
+Voici les 4 fichiers que nous avons modifié dans le container:
+
+1. * [users.conf](https://github.com/Ibra-Yves/Projet_Administration_System/blob/master/VoIP/config/users.conf) 
