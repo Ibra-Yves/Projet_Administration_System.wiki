@@ -19,7 +19,7 @@
 # **MISSION II : Mail**
 
 * [Configuration Mail](https://github.com/Ibra-Yves/Projet_Administration_System/tree/master/Mail)
-* [Installation Mail]()
+* [Installation Mail](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Installation-Mail)
 * [Troubleshooting Mail](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Troubleshooting-Mail)
 * [Monitoring Mail](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Monitoring-Mail)
 
