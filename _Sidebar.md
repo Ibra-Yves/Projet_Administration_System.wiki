@@ -21,7 +21,7 @@
 * [Configuration Mail](https://github.com/Ibra-Yves/Projet_Administration_System/tree/master/Mail)
 * [Installation Mail]()
 * [Installation Postfix]()
-* [Troubleshooting Mail]()
+* [Troubleshooting Mail](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Troubleshooting-Mail)
 * [Monitoring Mail](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Monitoring-Mail)
 
 
