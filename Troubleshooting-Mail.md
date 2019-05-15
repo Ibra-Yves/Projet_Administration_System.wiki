@@ -1,4 +1,4 @@
-En cas de problème avec le service Mail, il aller voir les logs dans ce script > `.setup.sh`. Et ces commandes ci-dessous nous permettrons de voir tous les logs:
+En cas de problème avec le service Mail, il faut aller voir les logs dans ce script > `.setup.sh`. Et les commandes ci-dessous nous permettrons d'avoir plus d'informations:
 
 > `./setup.sh debug fetchmail`
 
