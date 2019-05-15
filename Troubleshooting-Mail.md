@@ -1,5 +1,4 @@
-En cas de problème avec le service Mail, il faut se rendre dans: > /etc/.setup.sh ensuite, vous pouvez allez dans la partie debug: 
-
+En cas de problème avec le service Mail, il aller voir les logs dans ce script > `.setup.sh`. Et ces commandes ci-dessous nous permettrons de voir tous les logs:
 
 > `./setup.sh debug fetchmail`
 > `./setup.sh debug fail2ban [<unban> <ip-address>]`
