@@ -24,7 +24,7 @@
 
 * [Troubleshooting Web](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Troubleshooting-Web)
 
-* [Troubleshooting DB]()
+* [Troubleshooting DB](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Troubleshooting-DB)
 
 * [Monitoring Web](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Monitoring-Web)
 
