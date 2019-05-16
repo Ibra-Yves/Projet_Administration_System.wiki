@@ -13,7 +13,7 @@
 * [Configuration Web](https://github.com/Ibra-Yves/Projet_Administration_System/tree/master/Website)
 * [Installation Web](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Installation-Web)
 * [Configuration DB](https://github.com/Ibra-Yves/Projet_Administration_System/tree/master/Database)
-* [Installation DB]()
+* [Installation DB](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Installation-DB)
 * [Troubleshooting DNS](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Troubleshooting-DNS)
 * [Troubleshooting Web](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Troubleshooting-Web)
 * [Troubleshooting DB]()
