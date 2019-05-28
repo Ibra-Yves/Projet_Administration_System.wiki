@@ -1,6 +1,6 @@
 L'image que nous avons utilisé pour l'installation de VoIP est:
 
-> `docker pull projetadmin/adminprojetrep`
+> `docker pull projetadmin/adminprojetrep:voip`
 
 Pour lancer l'image il faut taper cette commande:
 
