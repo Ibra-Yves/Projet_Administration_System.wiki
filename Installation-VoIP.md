@@ -4,7 +4,7 @@ L'image que nous avons utilisé pour l'installation de VoIP est:
 
 Pour lancer l'image il faut taper cette commande:
 
-> `docker run -dti --name=voip -p 5060:5060/udp projetadmin/adminprojetrep:voip`
+> `docker run -dti --name=voip -p 5060:5060/udp -p 5060:5060/tcp -p 4569:4569/udp -p 4569:4569/tcp  projetadmin/adminprojetrep:voip`
 
 Voici les 4 fichiers que nous avons modifié dans le container:
 
