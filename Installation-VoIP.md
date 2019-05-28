@@ -1,6 +1,6 @@
 L'image que nous avons utilisé pour l'installation de VoIP est:
 
-> `docker pull matiuso/debisterisk`
+> `docker pull projetadmin/adminprojetrep`
 
 Pour lancer l'image il faut taper cette commande:
 
