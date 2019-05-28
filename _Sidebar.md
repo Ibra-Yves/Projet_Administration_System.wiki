@@ -47,7 +47,8 @@
 
 * [Troubleshooting VoIP](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Troubleshooting-VoIP)
 
-# **MISSION IV : Bonus**
+# **MISSION IV : Partage de fichiers**
 
-* [Partage de fichiers](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Partage-de-fichiers)
+* [Configuration](https://github.com/Ibra-Yves/Projet_Administration_System/tree/master/PartageFichier)
+* [Installation]()
 
