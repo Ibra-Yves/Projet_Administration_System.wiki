@@ -49,7 +49,7 @@
 
 # **MISSION IV : Partage de fichiers**
 
-* [Configuration](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Configuration)
+* [Configuration](https://github.com/Ibra-Yves/Projet_Administration_System/tree/master/PartageFichier)
 
 * [Installation](https://github.com/Ibra-Yves/Projet_Administration_System/wiki/Installation)
 
