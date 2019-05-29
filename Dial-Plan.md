@@ -7,7 +7,7 @@
 <table>
         <thead>
                 <tr>
-                        <th>Service</th>
+                        <th>Département</th>
                         <th>Description</th>
                 </tr>
         </thead>
@@ -19,11 +19,11 @@ il faut un numéro qui peut joindre l'intérieur et l'extérieur, on ne peut peu
                 </tr>
                 <tr>
                         <td>Secretaire</td>
-                        <td>Il dispose d’un PC sur lequel se trouve un soft-phone, lui permettant de contacter n’importe quel service.</td>
+                        <td>Il y a un PC sur lequel se trouve un soft-phone, qui permet de contacter n’importe quel service.</td>
                 </tr>
                 <tr>
                         <td>Service Comptable</td>
-                        <td>Réparti dans deux bureaux, il dispose d’un numéro unique permettant de joindre le premier comptable disponible, ainsi que d’un numéro spécifique par bureau. Les comptables peuvent joindre l’extérieur et tout le monde en interne à l’exception de la direction.</td>
+                        <td>Il y a deux bureaux, dont un numéro unique permettant de joindre le premier comptable disponible, ainsi qu'un numéro spécifique par bureau. Les comptables peuvent joindre l’extérieur et tout le monde en interne  à part la direction.</td>
                 </tr>
                 <tr>
                         <td>Commerciaux</td>
