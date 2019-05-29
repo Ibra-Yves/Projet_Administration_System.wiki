@@ -50,74 +50,63 @@ il faut un numéro qui peut joindre l'intérieur et l'extérieur, on ne peut peu
         </thead>
         <tbody>
                 <tr>
-                        <td>D</td>
+                        <td>Directeur</td>
                         <td>5001</td>
-                        <td>5001</td>
+                        <td>5999</td>
                 </tr>
                 <tr>
-                        <th>Secrétaire</th>
-                        <td>Gregor Clegane</td>
+                        <td>Secretaire</td>
                         <td>5002</td>
-                        <td>5002</td>
+                        <td>5999</td>
                 </tr>
                 <tr>
-                        <th>Comptables</th>
-                        <td></td>
+                      
+                        <td>Bureau des comptables</td>
                         <td>6000</td>
                         <td></td>
+                       
                 </tr>
                 <tr>
-                        <td></td>
-                        <td>Tyrion Lannister</td>
+                        <td>Comptable 1</td>
                         <td>6001</td>
-                        <td>6000</td>
+                        <td>6999</td>
+                      
                 </tr>
                 <tr>
-                        <td></td>
-                        <td>Cersei Lannister</td>
+                        <td>Comptable 2</td>
                         <td>6002</td>
-                        <td>6000</td>
+                        <td>6999</td>
                 </tr>
                 <tr>
-                        <th>Commerciaux</th>
-                        <td></td>
-                        <td>70XX</td>
-                        <td></td>
-                </tr>
-                <tr>
-                        <td></td>
-                        <td>Arya Stark</td>
+                      
+                        <td>Commercial 1</td>
                         <td>7001</td>
-                        <td>7001</td>
+                        <td>7999</td>
                 </tr>
                 <tr>
-                        <td></td>
-                        <td>Jon Snow</td>
+                        <td>Commercial 2</td>
                         <td>7002</td>
-                        <td>7002</td>
+                        <td>7999</td>
+                      
                 </tr>
                 <tr>
-                        <th>Atelier</th>
-                        <td>Julien</td>
+                       
+                        <td>Nicolas</td>
                         <td>8001</td>
-                        <td>8001</td>
+                        <td>8999</td>
                 </tr>
                 <tr>
-                        <th>Atelier</th>
-                        <td>Humbert</td>
+                        
+                        <td>Ibrahima</td>
                         <td>8002</td>
-                        <td>8002</td>
+                        <td>8999</td>
                 </tr>
                 <tr>
-                        <th>Atelier</th>
-                        <td>Simon</td>
+                       
+                        <td>Maxime</td>
                         <td>8003</td>
-                        <td>8003</td>
+                        <td>8999</td>
                 </tr>
-                <tr>
-                        <th>Atelier</th>
-                        <td>Shantou</td>
-                        <td>8004</td>
-                        <td>8004</td>
-                </tr>
+               
         </tbody>
+</table>
