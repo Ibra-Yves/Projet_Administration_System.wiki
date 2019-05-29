@@ -65,6 +65,17 @@ il faut un numéro qui peut joindre l'intérieur et l'extérieur, on ne peut peu
                         <td>6000</td>
                         <td></td>
                 </tr>
+                <tr>
+                        <td>Comptable 1</td>
+                        <td>6001</td>
+                        <td>6999</td>
+                </tr>
+                <tr>
+                        <td>Comptable 2</td>
+                        <td>6002</td>
+                        <td>6999</td>
+                </tr>
+
 
 
                 
