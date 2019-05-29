@@ -60,6 +60,13 @@ il faut un numéro qui peut joindre l'intérieur et l'extérieur, on ne peut peu
                         <td>5002</td>
                         <td>5999</td>
                 </tr>
+                <tr>
+                        <td>Bureau des comptables</td>
+                        <td>6000</td>
+                        <td></td>
+                </tr>
+
+
                 
       
 </table>
