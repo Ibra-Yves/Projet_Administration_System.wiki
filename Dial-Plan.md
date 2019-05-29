@@ -59,54 +59,6 @@ il faut un numéro qui peut joindre l'intérieur et l'extérieur, on ne peut peu
                         <td>5002</td>
                         <td>5999</td>
                 </tr>
-                <tr>
-                      
-                        <td>Bureau des comptables</td>
-                        <td>6000</td>
-                        <td></td>
-                       
-                </tr>
-                <tr>
-                        <td>Comptable 1</td>
-                        <td>6001</td>
-                        <td>6999</td>
-                      
-                </tr>
-                <tr>
-                        <td>Comptable 2</td>
-                        <td>6002</td>
-                        <td>6999</td>
-                </tr>
-                <tr>
-                      
-                        <td>Commercial 1</td>
-                        <td>7001</td>
-                        <td>7999</td>
-                </tr>
-                <tr>
-                        <td>Commercial 2</td>
-                        <td>7002</td>
-                        <td>7999</td>
-                      
-                </tr>
-                <tr>
-                       
-                        <td>Nicolas</td>
-                        <td>8001</td>
-                        <td>8999</td>
-                </tr>
-                <tr>
-                        
-                        <td>Ibrahima</td>
-                        <td>8002</td>
-                        <td>8999</td>
-                </tr>
-                <tr>
-                       
-                        <td>Maxime</td>
-                        <td>8003</td>
-                        <td>8999</td>
-                </tr>
-               
+                
         </tbody>
 </table>
