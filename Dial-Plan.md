@@ -18,7 +18,7 @@
 il faut un numéro qui peut joindre l'intérieur et l'extérieur, on ne peut peut appeler directement le directeur, il faut passer par la secrétaire.</td>
                 </tr>
                 <tr>
-                        <td>Secretaire</td>
+                        <td>Secrétariat</td>
                         <td>Il y a un PC sur lequel se trouve un soft-phone, qui permet de contacter n’importe quel service.</td>
                 </tr>
                 <tr>
