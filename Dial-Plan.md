@@ -42,7 +42,7 @@ il faut un numéro qui peut joindre l'intérieur et l'extérieur, on ne peut peu
 
 <hr>
 <table>
- <thead>
+        <thead>
                 <tr>
                         <th>Département</th>
                         <th>Numéro</th>
@@ -61,6 +61,6 @@ il faut un numéro qui peut joindre l'intérieur et l'extérieur, on ne peut peu
                         <td>5999</td>
                 </tr>
                 
-        </tbody>
+      
 </table>
 <hr>
