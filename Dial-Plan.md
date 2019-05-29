@@ -14,10 +14,10 @@
         <tbody>
                 <tr>
                         <td>Direction</td>
-                        <td>Pour la direction: 
-il faut un numéro qui peut joindre l'intérieur et l'extérieur
-On ne peut peut appeler directement
-il faut passer par la secrétaire.</td>
+                        <td>
+-il faut un numéro qui peut joindre l'intérieur et l'extérieur
+-On ne peut peut appeler directement
+-il faut passer par la secrétaire.</td>
                 </tr>
                 <tr>
                         <td>Secretaire</td>
