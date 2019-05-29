@@ -1,6 +1,6 @@
 # Principe du Dial Plan:
 
-
+<hr>
 <table>
         <thead>
                 <tr>
@@ -32,5 +32,7 @@ il faut un numéro qui peut joindre l'intérieur et l'extérieur, on ne peut peu
                 </tr>
         </tbody>
 
+</table>
 
+<hr>
 
