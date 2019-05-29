@@ -15,9 +15,7 @@
                 <tr>
                         <td>Direction</td>
                         <td>
--il faut un numéro qui peut joindre l'intérieur et l'extérieur
--On ne peut peut appeler directement
--il faut passer par la secrétaire.</td>
+il faut un numéro qui peut joindre l'intérieur et l'extérieur, on ne peut peut appeler directement le directeur, il faut passer par la secrétaire.</td>
                 </tr>
                 <tr>
                         <td>Secretaire</td>
