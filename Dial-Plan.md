@@ -109,3 +109,15 @@ il faut un numéro qui peut joindre l'intérieur et l'extérieur, on ne peut peu
       
 </table>
 <hr>
+
+> Groupe X (En attente)
+
+<table>
+        <thead>
+                <tr>
+                        <th>Département</th>
+                        <th>Numéro</th>
+                        <th>Boîte Vocale</th>
+                </tr>
+        </thead>
+</table>
