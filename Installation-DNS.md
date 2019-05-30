@@ -6,11 +6,11 @@ Pour accéder à nos sites, il faut tout simplement écrire "www.wt14.ephec-ti.b
 
 ### Installation 
 
-Nous avons décidés de prendre une image docker du dockerHub déjà existentielle et travailler avec BIND9.
+Nous avons décidés de prendre une image docker du dockerHub déjà existante et travailler avec BIND9.
 
 > `sameersbn/bind/`
 
-Commannde pour contruire l'image de Bind sur le dockerHub:
+Commande pour construire l'image de Bind sur le dockerHub:
 
 > `sudo docker pull sameersbn/bind`
 
@@ -27,7 +27,7 @@ Commande pour entrer dans le container docker:
 
 ### Configuration 
 
-Le serveur BIND a été configurée en ligne de commande et nous avons modifié trois fichiers : 
+Le serveur BIND a été configurée en ligne de commandes et nous avons modifié trois fichiers : 
 
 * [Fichiers BIND](https://github.com/Ibra-Yves/Projet_Administration_System/tree/master/DNS)
 
