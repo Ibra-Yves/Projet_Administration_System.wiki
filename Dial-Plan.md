@@ -116,7 +116,7 @@ il faut un numéro qui peut joindre l'intérieur et l'extérieur, on ne peut peu
                         <th>Rôle</th>
                 </tr>
         </thead>
-        <<tbody>
+        <tbody>
                 <tr>
                         <td>Directeur</td>
                         <td>100</td>
