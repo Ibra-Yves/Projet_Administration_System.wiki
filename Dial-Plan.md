@@ -111,9 +111,52 @@ il faut un numéro qui peut joindre l'intérieur et l'extérieur, on ne peut peu
 <table>
         <thead>
                 <tr>
-                        <th>Département</th>
-                        <th>Numéro</th>
-                        <th>Boîte Vocale</th>
+                        <th>Service</th>
+                        <th>Numéro SIP</th>
+                        <th>Rôle</th>
                 </tr>
         </thead>
+        <<tbody>
+                <tr>
+                        <td>Directeur</td>
+                        <td>100</td>
+                        <td>Peut joindre l'intérieur et l'extérieur</td>
+                </tr>
+                <tr>
+                        <td>Secretaire</td>
+                        <td>110</td>
+                        <td>Peut joindre n'importe quelle personne, chaque appel vers le directeur passe par la secretaire</td>
+                </tr>
+                <tr>
+                        <td>Comptables</td>
+                        <td>200</td>
+                        <td>Plusieurs numéros, un pour le bureau et un pour chaque comptable</td>
+                </tr>
+                <tr>
+                        <td></td>
+                        <td>201</td>
+                        <td></td>
+                </tr>
+                <tr>
+                        <td></td>
+                        <td>202</td>
+                        <td></td>
+                </tr>
+                <tr>
+                        <td>Commerciaux</td>
+                        <td>300</td>
+                        <td>Peuvent joindre tout le monde à part le directeur</td>
+                </tr>
+                <tr>
+                        <td></td>
+                        <td>301</td>
+                        <td></td>
+                </tr>
+                <tr>
+                        <td>Ouvrier</td>
+                        <td>400</td>
+                        <td>Peut appeler seulement en interne à part le directeur</td>
+                </tr>
+              
+         </tbody>
 </table>
