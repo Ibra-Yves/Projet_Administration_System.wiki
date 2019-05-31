@@ -106,7 +106,7 @@ il faut un numéro qui peut joindre l'intérieur et l'extérieur, on ne peut peu
 </table>
 <hr>
 
-> Groupe X (En attente)
+> Groupe 20
 
 <table>
         <thead>
@@ -158,5 +158,5 @@ il faut un numéro qui peut joindre l'intérieur et l'extérieur, on ne peut peu
                         <td>Peut appeler seulement en interne à part le directeur</td>
                 </tr>
               
-         </tbody>
+        
 </table>
